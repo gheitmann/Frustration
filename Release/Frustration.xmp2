@@ -1,0 +1,520 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PackageClass>
+  <Version>2.0</Version>
+  <Groups>
+    <Items>
+      <GroupItem Name="Default">
+        <ParentGroup />
+        <DisplayName>Default</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Frustration plugin, language and Titan skin files</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Plugins\Frustration.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7caca32a-2e2a-4ff3-80d7-246cc1530ab3}-Frustration.dll</ZipFileName>
+              <DestinationFilename>%Plugins%\Windows\Frustration.dll</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\hover_my frustration.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4fa008c2-6aa9-4dd6-9f09-a3edd3b1bbc8}-hover_my frustration.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\hover_my frustration.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_bl.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1b3d69b2-1e5f-4f43-a060-30aa8217dda9}-pos_bl.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_bl.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_bl1.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7c86f682-3f07-404d-9658-7451c8b5e5cb}-pos_bl1.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_bl1.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_bl2.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{22c0c5e5-78f4-4a57-8db5-6dbea4845a82}-pos_bl2.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_bl2.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_bl3.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1a93fff7-6bd3-465d-b51f-996688c3ca81}-pos_bl3.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_bl3.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_bl4.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{67fd5dc6-1f41-4af8-8389-d42a67623b8a}-pos_bl4.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_bl4.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_gn.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cc0d1827-513f-4562-b130-90bb2a81bca2}-pos_gn.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_gn.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_gn1.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{382594cb-a3a9-47f7-82ed-71ac74c4bc90}-pos_gn1.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_gn1.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_gn2.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{45873248-6902-4c71-8865-9e8681253a07}-pos_gn2.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_gn2.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_gn3.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{aac13e91-faee-43f3-aa1a-86a52f8ce93b}-pos_gn3.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_gn3.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_gn4.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b5550f32-5c57-4812-80f7-e3b36514fbdc}-pos_gn4.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_gn4.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_l_bl.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9e5f0f63-dca9-4692-96ac-a1ea4179ec2c}-pos_l_bl.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_l_bl.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_l_gn.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ddb8d0ae-ebcc-4a38-ae1c-284329c54b22}-pos_l_gn.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_l_gn.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_l_rd.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2b45cb7e-ba39-4d28-be2f-e45ec17a0f43}-pos_l_rd.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_l_rd.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_l_ye.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{db30599a-89fd-4d45-a06b-bddc47b62a51}-pos_l_ye.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_l_ye.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_rd.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d056759d-9c18-4766-b885-3d9ec2cc5e66}-pos_rd.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_rd.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_rd1.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b5840509-b7b6-4309-b6f8-58bfc015b04f}-pos_rd1.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_rd1.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_rd2.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d085c8de-71f5-40b6-9103-9424cb73ad66}-pos_rd2.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_rd2.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_rd3.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{de118d3a-fb95-4696-8ec3-9cb851f08b02}-pos_rd3.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_rd3.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_rd4.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{68880183-6656-44ca-a0a8-064c16e45f8a}-pos_rd4.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_rd4.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_wh.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4af7a5e9-7c1a-441a-9414-6147838face5}-pos_wh.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_wh.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_ye.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1f7da7d3-4359-4c76-9ed1-5e1997330b75}-pos_ye.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_ye.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_ye1.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6e21d70b-c77d-4113-9e41-a7b3d66dc5ab}-pos_ye1.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_ye1.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_ye2.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1f04fccc-3f32-4db2-8292-fa0cc3f55c2d}-pos_ye2.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_ye2.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_ye3.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ea485f9f-478a-4613-89b7-8eb17ce453f6}-pos_ye3.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_ye3.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\pos_ye4.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ec304ffe-01a9-4223-b71d-919ecb7af003}-pos_ye4.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\pos_ye4.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\w1.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8236ce7c-b148-4fe7-bbf1-40ca8d1c3f2a}-w1.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\w1.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\w2.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{76907ad1-2eb6-44bc-a3b9-51bf16f7ec54}-w2.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\w2.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\w3.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{397b1fa2-3271-4cbb-8b94-904d495a935f}-w3.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\w3.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\w4.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cd7993d5-8c0f-4a2f-9165-e54c82335dd3}-w4.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\w4.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\w5.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b4c8abfa-4338-4d24-b7ae-5f2633f91ac2}-w5.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\w5.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Media\Frustration\w6.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4e58656f-09f5-41c0-b5e6-3ff8eac05e5f}-w6.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Frustration\w6.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Sounds\dice.snd</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cd2889b2-4a84-4cde-a48e-be246362d063}-dice.snd</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Sounds\dice.snd</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Sounds\new.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2543b96c-8542-4723-9ac6-569b3493fde4}-new.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Sounds\new.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Sounds\punch.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5ac62313-edc3-41d9-8bc8-e4713981cbff}-punch.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Sounds\punch.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Default\Sounds\tick.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fe61b415-e400-42ce-bca4-dc7a46703812}-tick.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Sounds\tick.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>Skin\Blue3wide\MyFrustration.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{35590d9b-1012-4718-8d22-831a5d5df505}-MyFrustration.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\MyFrustration.xml</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+    </Items>
+  </Groups>
+  <Sections>
+    <Items>
+      <SectionItem Guid="950f0bd4-b21d-4cfb-b5ee-8d12d0129679" Name="Welcome Screen" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>Welcome to the Extension Installer for [Name]</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Description">
+              <Value>This will install [Name] version [Version] on your computer.
+It is recommended that you close all other applications before continuing.
+Click Next to continue or Cancel to exit Setup.
+
+Best Regards
+ajs</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Welcome Screen</PanelName>
+        <WizardButtonsEnum>NextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="ea79a142-a7c9-4530-b7a8-d3eac63eef42" Name="Install Section" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value>Installing the [Name] extension...</Value>
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="" Condition="None">
+              <Params>
+                <Items />
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+          </Items>
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Install Section</PanelName>
+        <WizardButtonsEnum>Next</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="e4d0d8f2-ad3d-4036-a846-cb0122f99fd8" Name="Setup Complete" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>The Extension Installer Wizard has successfully installed [Name].</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Show radio buttons">
+              <Value />
+              <ValueType>Bool</ValueType>
+              <Description>Use radiobutton in place of combobox</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Setup Complete</PanelName>
+        <WizardButtonsEnum>Finish</WizardButtonsEnum>
+      </SectionItem>
+    </Items>
+  </Sections>
+  <Dependencies>
+    <Items>
+      <DependencyItem>
+        <Type>MediaPortal</Type>
+        <Id />
+        <MinVersion>
+          <Major>*</Major>
+          <Minor>*</Minor>
+          <Build>*</Build>
+          <Revision>*</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>*</Major>
+          <Minor>*</Minor>
+          <Build>*</Build>
+          <Revision>*</Revision>
+        </MaxVersion>
+        <WarnOnly>false</WarnOnly>
+        <Message />
+        <Name>MediaPortal</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+      <DependencyItem>
+        <Type>Skin</Type>
+        <Id />
+        <MinVersion>
+          <Major>1</Major>
+          <Minor>4</Minor>
+          <Build>0</Build>
+          <Revision>0</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>1</Major>
+          <Minor>4</Minor>
+          <Build>0</Build>
+          <Revision>0</Revision>
+        </MaxVersion>
+        <WarnOnly>true</WarnOnly>
+        <Message>Requires Skin version 1.4.0.0 to 1.4.0.0.</Message>
+        <Name>Skin</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+      <DependencyItem>
+        <Type>Installer</Type>
+        <Id />
+        <MinVersion>
+          <Major>1</Major>
+          <Minor>9</Minor>
+          <Build>0</Build>
+          <Revision>0</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>1</Major>
+          <Minor>99</Minor>
+          <Build>999</Build>
+          <Revision>999</Revision>
+        </MaxVersion>
+        <WarnOnly>true</WarnOnly>
+        <Message>Requires Installer version 1.9.0.0 to 1.99.999.999</Message>
+        <Name>Installer</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+    </Items>
+  </Dependencies>
+  <PluginDependencies>
+    <Items />
+  </PluginDependencies>
+  <GeneralInfo>
+    <Name>Frustration</Name>
+    <Id>1c78d94f-3958-49a2-a001-1338b948ae49</Id>
+    <Author>MediaPortal community</Author>
+    <HomePage />
+    <ForumPage />
+    <UpdateUrl />
+    <Version>
+      <Major>0</Major>
+      <Minor>3</Minor>
+      <Build>0</Build>
+      <Revision>0</Revision>
+    </Version>
+    <ExtensionDescription>Frustration dice game for MediaPortal.</ExtensionDescription>
+    <VersionDescription>MediaPortal 1.39 port (AnyCPU, Titan skin).</VersionDescription>
+    <DevelopmentStatus>Stable</DevelopmentStatus>
+    <OnlineLocation />
+    <ReleaseDate>2026-12-16T02:17:37</ReleaseDate>
+    <Tags>game, dice</Tags>
+    <PlatformCompatibility>AnyCPU</PlatformCompatibility>
+    <Location>C:\OpenCode\SPlugins\src\Frustration\Release\Frustration.mpe1</Location>
+    <Params>
+      <Items>
+        <SectionParam Name="Icon">
+          <Value />
+          <ValueType>File</ValueType>
+          <Description>The icon file of the package (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Online Icon">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>The icon file of the package stored online (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Configuration file">
+          <Value />
+          <ValueType>Template</ValueType>
+          <Description>The file used to configure the extension.
+ If have .exe extension the will be executed
+ If have .dll extension used like MP plugin configuration</Description>
+        </SectionParam>
+        <SectionParam Name="Online Screenshots">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>Online stored screenshot urls separated by ; </Description>
+        </SectionParam>
+        <SectionParam Name="Force to uninstall on update">
+          <Value>YES</Value>
+          <ValueType>Bool</ValueType>
+          <Description>Show dialog and force to uninstall previous version when updating an extension. Should only be disabled if you are using an NSIS/MSI installer.</Description>
+        </SectionParam>
+      </Items>
+    </Params>
+  </GeneralInfo>
+  <ProjectSettings>
+    <FolderGroups>
+      </FolderGroups>
+    <ProjectFilename>SpectrumAnalyzer.xmp2</ProjectFilename>
+    <UpdatePath1>SpectrumAnalyzer.xml</UpdatePath1>
+    <UpdatePath2 />
+    <UpdatePath3 />
+  </ProjectSettings>
+  <IsSkin>false</IsSkin>
+</PackageClass>

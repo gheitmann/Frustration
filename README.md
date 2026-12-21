@@ -24,6 +24,7 @@ msbuild MyFrustration/MyFrustration/MyFrustration.csproj /t:Rebuild /p:Configura
 ## Status
 
 * builds against MediaPortal 1.39 (Release) with 0 errors
+* 0.3.0.1: replaced legacy Blue3 `font16` with `TitanLight16` in the Titan skin XML
 * window 32647501 opens with Ludo board, dice and controls in the MediaPortal 1.39 Titan test client
 * package passes release preflight and portable client smoke test
 
